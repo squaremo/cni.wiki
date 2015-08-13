@@ -1,6 +1,6 @@
-# TODO
+## TODO
 
-## CLI tool
+### CLI tool
 
  * more options for CLI -> more features in API
    * add all nets (default behaviour?)
@@ -29,13 +29,13 @@
    plugin, is kind of a pain. Is there a better way of encapsulting
    that.
 
-## Refactoring
+### Refactoring
 
  * Ways of finding the plugin path
  * Loading network configurations (look at rkt)
  * skel -> pkg/plugin (if there's other stuff that could be there)
 
-## [done]
+### Done
 
  [x] name of network is given in JSON, not in filename
  [x] deal with plugin error returns
