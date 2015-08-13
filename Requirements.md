@@ -19,7 +19,7 @@ are ultimately written into the pod filesystem (for recovery
 purposes?).
 
 Questions:
- * Where are routes returned by the plugin set up? (Are they?)
+ * Where are routes returned by the plugin set up? (Answer: as part of ipam.go#ConfigureIface, which the plugin is supposed to call)
  * Where do port forwards fit in -- ought they be the responsibility
    of rkt, or CNI?
 
