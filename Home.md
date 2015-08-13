@@ -13,6 +13,8 @@ See also [Requirements](Requirements)
    * list nets available
    * list nets attached
 
+ * use namespace from config.json (i.e., from runc config)
+
 ### Niggles
 
  * parsing the result to exec then ignoring it for Del
