@@ -37,9 +37,8 @@
 
 ### Done
 
- [x] name of network is given in JSON, not in filename
- [x] deal with plugin error returns
-
- [x] ExecAdd v execPlugin. One constructs an env, one inherits it --
+ * [x] name of network is given in JSON, not in filename
+ * [x] deal with plugin error returns
+ * [x] ExecAdd v execPlugin. One constructs an env, one inherits it --
    so perhaps it could be factored into `ExecPlugin(..., env
    []string)` in pkg/invoke.
