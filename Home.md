@@ -21,6 +21,8 @@ See also [Requirements](Requirements)
 
 ## Questions
 
+ * Do we expect this to be usable on anything other than Linux? (the plugins, and the ConfigureIface thing, rely on netlink and iptables)
+
  * Where should environment variables be taken into account?
    * Could the environment vars be encoded as a struct, then processed
      by exec, rather than []string
