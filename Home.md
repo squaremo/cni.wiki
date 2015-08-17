@@ -15,6 +15,10 @@ See also [Requirements](Requirements)
 
  * use namespace from config.json (i.e., from runc config)
 
+### Doc
+
+ * godocument the API
+
 ### Niggles
 
  * parsing the result to exec then ignoring it for Del
