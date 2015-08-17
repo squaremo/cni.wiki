@@ -13,7 +13,10 @@ See also [Requirements](Requirements)
    * list nets available
    * list nets attached
 
+ * wrap other commands `cnitool wrap -- blah ...`
  * use namespace from config.json (i.e., from runc config)
+
+ * interface vs via routes
 
 ### Doc
 
